@@ -7,35 +7,36 @@ Every function
 
 	@Path("/login")
 	public class RestServerService {
+
 		@Path("/user")
-		public Response validateLogin(UserDTO userDTO)
 		//accesses LoginDAO
+		public Response validateLogin(UserDTO userDTO)
 
 		@Path("/saveRobot")
-		public Response saveRobot(RobotDTO robotDTO)
 		//accesses SaveRobotDAO
+		public Response saveRobot(RobotDTO robotDTO)
 
 		@Path("/listRobots")
-		public Response getRobotList(RobotDTO robotDTO)
 		//accesses SaveRobotDAO
+		public Response getRobotList(RobotDTO robotDTO)
 
 		@Path("/getRobocode")
-		public Response getRobocode(RobotDTO robotDTO)
 		//accesses SaveRobotDAO
+		public Response getRobocode(RobotDTO robotDTO)
 
 		@Path("/updateRobot")
-		public Response updateRobot(RobotDTO robotDTO)
 		//accesses SaveRobotDAO
+		public Response updateRobot(RobotDTO robotDTO)
 
 		@Path("/registerUser")
-		public Response registerUser(UserDTO userDTO)
 		//accesses RegistrationDAO
+		public Response registerUser(UserDTO userDTO)
 
 		@Path("/createdomain")
-		public Response createdomain(DomainDTO domainDTO)
 		//accesses DomainDAO
+		public Response createdomain(DomainDTO domainDTO)
 
 		@Path("/getRobotforBattle")
-		public Response getRobotForBattle(String RobotName)
 		//accesses SaveRobotDAO
+		public Response getRobotForBattle(String RobotName)
 }
