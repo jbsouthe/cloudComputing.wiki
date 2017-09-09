@@ -3,6 +3,8 @@ Every function
 * @Produces({ MediaType.APPLICATION_JSON })
 * is annotated as a POST request
 
+---
+
 	@Path("/login")
 	public class RestServerService {
 		@Path("/user")
