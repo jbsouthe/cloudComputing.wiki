@@ -25,3 +25,4 @@ Every function @Consumes({ MediaType.APPLICATION_JSON }), @Produces({ MediaType.
 
 		@Path("/getRobotforBattle")
 		public Response getRobotForBattle(String RobotName)
+}
