@@ -1,4 +1,4 @@
-Despite the misleading name, this class is a catch-all for functionality regarding Robots.
+Despite the misleading name, this class is a catch-all for functionality regarding storing and retrieving robots.
 
 ---
 
