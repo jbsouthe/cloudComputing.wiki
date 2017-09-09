@@ -1,4 +1,7 @@
-Every function @Consumes({ MediaType.APPLICATION_JSON }), @Produces({ MediaType.APPLICATION_JSON }), and is annotated as a POST request.
+Every function
+* @Consumes({ MediaType.APPLICATION_JSON })
+* @Produces({ MediaType.APPLICATION_JSON })
+* is annotated as a POST request
 
     @Path("/login")
     public class RestServerService {
