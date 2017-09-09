@@ -1,1 +1,5 @@
-Welcome to the cloudComputing wiki!
+# Domain
+
+- DomainID (Integer)
+- DomainName (String)
+- CreatedDate (Date)
