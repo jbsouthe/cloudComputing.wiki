@@ -1,0 +1,54 @@
+# Lab Environment Overview
+
+The lab environment is made up of 8 physical servers in ECSS 3.217 connected on a private segment with a NAT router for access to the outside network.
+
+## Firewall information
+The Network Segment is 192.168.1.0/24 and the servers are named node1 - node8
+
+The Firewall NAT Router is 192.168.1.1 on the inside segment and externally as 10.176.68.248 The userid is admin and the password is "password" for administration from the internal segment.
+
+Here are the current port forward rules configured:
+
+|External Port|Internal Address|InternalPort|Description|
+|-------------|----------------|------------|-----------|
+|2222| 192.168.1.211| 22| SSH Access to node1 for all our work|
+
+### Connecting to node1 from home
+
+To get into node1 from home you need to first connect to either the UTD VPN network, or ssh into csgrads1.utdallas.edu with your Netid and password. For example, with my Netid:
+
+    ssh -l jbs130430 csgrads1.utdallas.edu
+
+Then once inside a UTD host or network with VPN you can connect through the firewall router:
+
+    ssh -l admin 10.176.68.248 -p 2222
+
+## Lab Hosts
+
+The following hosts are configured on the lab network for our use:
+
+|Hostname|IP Address|Notes|
+|-----------|-----------|-----------------------------------|
+|node1| 192.168.1.211|Admin SSH, Master cluster node|
+|node2| 192.168.1.205|TBD|
+|node3| 192.168.1.221|TBD|
+|node4| 192.168.1.5|TBD|
+|node5| 192.168.1.151|TBD|
+|node6| 192.168.1.160|TBD|
+|node7| 192.168.1.170|TBD|
+|node8| 192.168.1.111|todo: need sshd started on machine groupb1-n5/groupb1-n5|
+
+## User ids and Root
+
+Please keep these userids and passwords confidential, they are documented here for us to use, but be careful in sharing this document with others
+
+|Userid|Password|Notes|
+|--------|---------|---------------|
+|admin|ecsadm1n|Main working ID with full sudo access|
+|root|ecsadm1n|root user of system, only use in an emergency|
+
+### Don't login as root, use sudo instead
+
+When requiring privileges to execute a command, please refrain from logging in as root and instead make use of sudo. the admin user has full sudo access on the system, and commands can be executed by simply prepending sudo to the command line:
+
+    sudo id -a
