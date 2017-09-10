@@ -1,12 +1,12 @@
 # Robocode Entities
 
-## Domain
+### Domain
 
 - DomainID (Integer)
 - DomainName (String)
 - CreatedDate (Date)
 
-## Robots
+### Robots
 
 - Robot_Id (Integer) (Primary Key)
 - Robot_Name (String)
@@ -21,7 +21,7 @@
 - Created_Date (Date)
 - Updated_Date (String)
 
-## Users
+### Users
 
 - UserID (String)
 - UserName (String)
@@ -31,7 +31,7 @@
 - AccountStatus (Bit)
 
 # JSP Files
-## EditRobot2.jsp, NewRobot.jsp, and ViewRobot.jsp
+### EditRobot2.jsp, NewRobot.jsp, and ViewRobot.jsp
 
 There are three EditRobot.jsp files - EditRobot, EditRobot2, and EditRobot3. Only EditRobot2.jsp is used (Specifically, it is used in CompileServlet.java and UpdateRobotServlet.java).
 
@@ -41,7 +41,7 @@ The data is stored at jdbc:mysql://localhost:3306/robocode. It seems pretty unsa
 
 Variable names in this file are pretty terrible (resultset, value1, value2, value3, map, domain_robot_map). value1 is a tenant, value2 is a domain, value3 is a robot, map is a Hashmap between tenants and their domains, domain_robot_map is a Hashmap between domains and their robots, and resultset is the result of the query "SELECT userID, packageID, robotID from robot".
 
-## PlayBattle.jsp
+### PlayBattle.jsp
 
 Once again, there are two PlayBattles, PlayBattle.jsp and PlayBattle2.jsp. Here, it appears PlayBattle2.jsp contains HTML which is called by PlayBattle.jsp in the `Play()` function.
 
@@ -99,3 +99,26 @@ To-Do
 # Servlet Directory
 
 To-Do
+
+# SaveRobotDAO
+
+Despite the misleading name, this class is a catch-all for functionality regarding storing and retrieving robots.
+
+---
+
+	public class SaveRobotDAO {
+
+		//saves robot to database
+		public String saveRobot(RobotDTO robotDTO)
+
+		//returns all robots with same UserId and PackageId as input robot
+		public List<RobotDTO> getRobotList(RobotDTO robotDTO)
+
+		//??? I assume this returns a robot's code? Function body is confusing.
+		public RobotDTO getRobocode(RobotDTO robotDTO)
+
+		//writes robot's code to file specified by robotDTO.getFilePath()
+		public String updateRobot(RobotDTO robotDTO)
+
+		//retrieves robot with specified name from database
+		public RobotDTO getRoboCodeforBattle(String robotName)
