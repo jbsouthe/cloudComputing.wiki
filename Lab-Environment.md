@@ -15,7 +15,7 @@ Here are the current port forward rules configured:
 
 ### Connecting to node1 from home
 
-To get into node1 from home you need to first connect to either the UTD VPN network, or ssh into csgrads1.utdallas.edu with your Netid and password. For example, with my Netid:
+To get into node1 from home you need to first connect to either the UTD VPN network, or ssh into csgrads1.utdallas.edu with your Netid and password. Windows users can use putty, you just need to point to the IP address and port. Mac OS X and linux users can simply ssh for example, with my Netid:
 
     ssh -l jbs130430 csgrads1.utdallas.edu
 
