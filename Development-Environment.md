@@ -1,0 +1,88 @@
+# Local Development Environment
+
+## Required Software
+
+To begin, you will need to download both git and ant as well as the standard Java JDK. You may even want an IDE, whatever best fits your own personal style, but here are the links for a few things:
+
+- Ant: https://ant.apache.org/bindownload.cgi
+- Git: https://git-scm.com/downloads
+- Java JDK: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
+## Github checkout
+
+You most likely already have this, but in case you do not and want to get started you will need to clone the repository:
+
+    git clone https://github.com/jbsouthe/cloudComputing.git
+
+This will create a local copy of files at the most current level.
+
+## Build javadoc files for reference
+
+To build the project javadoc files run the ant command with the target of docs:
+
+    ant docs
+    Buildfile: /Users/john.southerland/Google Drive/Code/cloudComputing/build.xml
+    
+    init:
+        [mkdir] Created dir: /Users/john.southerland/Google Drive/Code/cloudComputing/build/classes
+        [mkdir] Created dir: /Users/john.southerland/Google Drive/Code/cloudComputing/build/test
+        [mkdir] Created dir: /Users/john.southerland/Google Drive/Code/cloudComputing/javadocs
+        [mkdir] Created dir: /Users/john.southerland/Google Drive/Code/cloudComputing/dist
+    
+    docs:
+      [javadoc] /Users/john.southerland/Google Drive/Code/cloudComputing/src contains source files in the default package, you must specify them as source files not packages.
+      [javadoc] Generating Javadoc
+      [javadoc] Javadoc execution
+      [javadoc] Loading source files for package DAO...
+      [javadoc] Loading source files for package DTO...
+      [javadoc] Loading source files for package Entity...
+      [javadoc] Loading source files for package ServerService...
+      [javadoc] Loading source files for package Service...
+      [javadoc] Loading source files for package com.DAO...
+      [javadoc] Loading source files for package com.DTO...
+      [javadoc] Loading source files for package com.servlets...
+      [javadoc] Loading source files for package edu.utdallas...
+      [javadoc] Loading source files for package org.json...
+      [javadoc] Loading source files for package org.sampleapp...
+      [javadoc] Loading source files for package org.sampleapp.dto...
+      [javadoc] Loading source files for package org.sampleapp.exceptions...
+      [javadoc] Loading source files for package org.sampleapp.services...
+      [javadoc] Loading source files for package org.sampleapp.tokenhandler...
+      [javadoc] Loading source files for package org.sampleapp.utils...
+      [javadoc] Loading source files for package robocode...
+      [javadoc] Loading source files for package servlets...
+      [javadoc] Constructing Javadoc information...
+      [javadoc] Standard Doclet version 1.8.0_144
+      [javadoc] Building tree for all the packages and classes...
+      [javadoc] Building index for all the packages and classes...
+      [javadoc] Building index for all classes...
+      [javadoc] Generating /Users/john.southerland/Google Drive/Code/cloudComputing/javadocs/help-doc.html...
+      [javadoc] 18 errors
+      [javadoc] 55 warnings
+      
+      BUILD SUCCESSFUL
+      Total time: 7 seconds
+
+## Compiling the project
+
+To compile the java code and ensure it is correct, the default build descriptor is compile so just run:
+
+    ant
+
+## Deploying to the local tomcat development instance
+
+To build and deploy to the local tomcat server run:
+
+    ant deploy
+
+
+## Starting the Development tomcat server
+
+Tomcat is installed and configured for the web application in the root of the development tree. This installation will run on Windows as well as Unix operating systems. simply start the server with the command, on linux and Mac OS X:
+
+    ./apache-tomcat-7.0.81/bin/startup.sh
+
+or, on Windows:
+
+    .\apache-tomcat-7.0.81\bin\startup.bat
+
