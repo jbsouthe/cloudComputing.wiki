@@ -98,13 +98,15 @@ At a minimum install mysql server, but also consider installing MySQL Workbench 
 
 ## Access configuration for the legacy web code
 
-The legacy code uses the following connection information throughout the application in variable ways, for now, and until we clean this up, please make sure to create the root user with password "password" and use the default mysql server port 3306
+The legacy code uses the following connection information throughout the application in variable ways, for now, and until we clean this up, please make sure to create the root user with password "root" and use the default mysql server port 3306
 
     <Resource name="jdbc/testdb" auth="Container"
               type="javax.sql.DataSource" driverClassName="com.mysql.jdbc.Driver"
               url="jdbc:mysql://localhost:3306/robocode"
-              username="root" password="password" maxActive="20" maxIdle="10" maxWait="-1"/>
+              username="root" password="root" maxActive="20" maxIdle="10" maxWait="-1"/>
     </Context>
+
+This was recently updated, because the password is actually hard coded in the tsp files as "root"
 
 ## Creating the robocode schema
 
