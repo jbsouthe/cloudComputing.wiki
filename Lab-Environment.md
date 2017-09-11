@@ -31,8 +31,8 @@ The following hosts are configured on the lab network for our use:
 |Hostname|IP Address|Notes|
 |-----------|-----------|-----------------------------------|
 |node1| 192.168.1.211|Admin SSH, Master cluster node|
-|node2| 192.168.1.205|TBD, port 2222 ssh for some reason|
-|node3| 192.168.1.221|TBD, port 2223 ssh for some reason|
+|node2| 192.168.1.205|TBD, port 2223 ssh for some reason|
+|node3| 192.168.1.221|TBD, port 2222 ssh for some reason|
 |node4| 192.168.1.5|TBD|
 |node5| 192.168.1.151|TBD|
 |node6| 192.168.1.160|TBD|
