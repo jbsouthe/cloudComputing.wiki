@@ -86,3 +86,32 @@ or, on Windows:
 
     .\apache-tomcat-7.0.81\bin\startup.bat
 
+# Install local mysql database
+
+To run the application, you will need a local mysql database. This can't be distributed easily, but we can document the install and config process to simplify getting up to speed. 
+
+## Download mysql for your Operating System
+
+Community versions of the mysql product can be downloaded here: https://dev.mysql.com/downloads/
+
+At a minimum install mysql server, but also consider installing MySQL Workbench for administrative access to the database. On first login with this tool the root user will have to change password from the temporary install password to the one below.
+
+## Access configuration for the legacy web code
+
+The legacy code uses the following connection information throughout the application in variable ways, for now, and until we clean this up, please make sure to create the root user with password "password" and use the default mysql server port 3306
+
+    <Resource name="jdbc/testdb" auth="Container"
+              type="javax.sql.DataSource" driverClassName="com.mysql.jdbc.Driver"
+              url="jdbc:mysql://localhost:3306/robocode"
+              username="root" password="password" maxActive="20" maxIdle="10" maxWait="-1"/>
+    </Context>
+
+## Creating the robocode schema
+
+We have a backup of a working legacy database, this can be restored by running the sql script connected to the mysql database. On a Mac or Unix OS this can be done on the command line or within Workbench on any OS. As an example, here is the command on the former:
+
+    mysql -u root -p < Robocode_Dump20170909.sql 
+    Enter password: 
+    ERROR 1146 (42S02) at line 24: Table 'robocode.battlestat' doesn't exist
+
+It looks like the dump supplied by the TA does not contain create table statements, so it is not useful. I have emailed her this information and asked for a full export. I will continue this and update once she sends that.
