@@ -112,8 +112,7 @@ This was recently updated, because the password is actually hard coded in the ts
 
 We have a backup of a working legacy database, this can be restored by running the sql script connected to the mysql database. On a Mac or Unix OS this can be done on the command line or within Workbench on any OS. As an example, here is the command on the former:
 
-    mysql -u root -p < Robocode_Dump20170909.sql 
+    mysql -u root -p < Robocode_Dump.sql 
     Enter password: 
-    ERROR 1146 (42S02) at line 24: Table 'robocode.battlestat' doesn't exist
 
-It looks like the dump supplied by the TA does not contain create table statements, so it is not useful. I have emailed her this information and asked for a full export. I will continue this and update once she sends that.
+This creates the needed tables for the legacy application, it should begin working if you have everything correctly configured.
