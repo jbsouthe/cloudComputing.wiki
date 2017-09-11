@@ -23,6 +23,10 @@ Then once inside a UTD host or network with VPN you can connect through the fire
 
     ssh -l admin 10.176.68.186 -p 2222
 
+or
+
+    ssh -l admin 10.176.68.186 -p 2223
+
 ## Lab Hosts
 
 The following hosts are configured on the lab network for our use:
