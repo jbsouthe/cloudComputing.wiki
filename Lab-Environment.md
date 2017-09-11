@@ -5,7 +5,7 @@ The lab environment is made up of 8 physical servers in ECSS 3.217 connected on 
 ## Firewall information
 The Network Segment is 192.168.1.0/24 and the servers are named node1 - node8
 
-The Firewall NAT Router is 192.168.1.1 on the inside segment and externally as 10.176.68.248 The userid is admin and the password is "password" for administration from the internal segment.
+The Firewall NAT Router is 192.168.1.1 on the inside segment and externally as 10.176.68.186 The userid is admin and the password is "password" for administration from the internal segment.
 
 Here are the current port forward rules configured:
 
@@ -22,11 +22,11 @@ To get into node1 from home you need to first connect to either the UTD VPN netw
 
 Then once inside a UTD host or network with VPN you can connect through the firewall router:
 
-    ssh -l admin 10.176.68.248 -p 2222
+    ssh -l admin 10.176.68.186 -p 2222
 
 or
 
-    ssh -l admin 10.176.68.248 -p 2223
+    ssh -l admin 10.176.68.186 -p 2223
 
 ## Lab Hosts
 
