@@ -12,7 +12,6 @@ Here are the current port forward rules configured:
 |External Port|Internal Address|InternalPort|Description|
 |-------------|----------------|------------|-----------|
 |2222| 192.168.1.221| 22| SSH Access to node1 for all our work|
-|-------------|----------------|------------|-----------|
 |2223| 192.168.1.205| 22| SSH Access to node2 for all our work|
 
 ### Connecting to node1 from home
