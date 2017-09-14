@@ -22,8 +22,9 @@ To get into node1 from home you need to first connect to either the UTD VPN netw
 
 Then once inside a UTD host or network with VPN you can connect through the firewall router:
 
-    |ssh -l admin 10.176.68.186 -p 2222|node1|
-    |ssh -l admin 10.176.68.186 -p 2223|node2|
+|Command|Entry Node|
+|ssh -l admin 10.176.68.186 -p 2222|node1|
+|ssh -l admin 10.176.68.186 -p 2223|node2|
 
 ## Lab Hosts
 
