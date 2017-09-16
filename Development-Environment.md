@@ -126,7 +126,7 @@ This was recently updated, because the password is actually hard coded in the ts
 
 We have a backup of a working legacy database, this can be restored by running the sql script connected to the mysql database. On a Mac or Unix OS this can be done on the command line or within Workbench on any OS. As an example, here is the command on the former:
 
-    mysql -u root -p < Robocode_Dump.sql 
+    mysql -u root -p < ./dba/robocode-john091617.sql 
     Enter password: 
 
 This creates the needed tables for the legacy application, it should begin working if you have everything correctly configured.
