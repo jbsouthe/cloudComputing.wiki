@@ -86,6 +86,8 @@ or, on Windows:
 
     .\apache-tomcat-7.0.81\bin\startup.bat
 
+If you get an error that CATALINA_HOME is not defined, set your `CATALINA_HOME` environmental variable to wherever CloudComputing\apache-tomcat-6.0.35 is located on your machine. Make sure to add `%CATALINA_HOME%\bin` to your PATH.
+
 # Install local mysql database
 
 To run the application, you will need a local mysql database. This can't be distributed easily, but we can document the install and config process to simplify getting up to speed. 
