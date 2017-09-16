@@ -88,6 +88,18 @@ or, on Windows:
 
 If you get an error that CATALINA_HOME is not defined, set your `CATALINA_HOME` environmental variable to wherever CloudComputing\apache-tomcat-6.0.35 is located on your machine. Make sure to add `%CATALINA_HOME%\bin` to your PATH.
 
+## Stopping the Development tomcat server
+
+When you want to stop the server, run the following commands.
+
+On linux and Mac OS X:
+
+    ./apache-tomcat-7.0.81/bin/shutdown.sh
+
+or, on Windows:
+
+    .\apache-tomcat-7.0.81\bin\shutdown.bat
+
 # Install local mysql database
 
 To run the application, you will need a local mysql database. This can't be distributed easily, but we can document the install and config process to simplify getting up to speed. 
