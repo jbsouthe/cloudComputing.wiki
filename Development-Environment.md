@@ -130,3 +130,7 @@ We have a backup of a working legacy database, this can be restored by running t
     Enter password: 
 
 This creates the needed tables for the legacy application, it should begin working if you have everything correctly configured.
+
+# Running Robocode
+
+Once you have all the prerequisites installed and Tomcat is running, go to http://localhost:8080/roboweb to access the application.
