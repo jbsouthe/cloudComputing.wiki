@@ -53,3 +53,9 @@ Please keep these userids and passwords confidential, they are documented here f
 When requiring privileges to execute a command, please refrain from logging in as root and instead make use of sudo. the admin user has full sudo access on the system, and commands can be executed by simply prepending sudo to the command line:
 
     sudo id -a
+
+# Copying Files between Nodes
+
+If you need to copy a file on some node X to the node you're currently working on, use the following command:
+
+    scp admin@node#:path/to/file .
