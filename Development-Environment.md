@@ -136,4 +136,4 @@ then browse and enter the sql file from .dba/ directory.
 
 # Running Robocode
 
-Once you have all the prerequisites installed and Tomcat is running, go to http://localhost:8080/roboweb to access the application.
+Once you have all the prerequisites installed and Tomcat is running, go to http://localhost:8080/roboweb to access the application. If you see a login screen then use the userid: admin with password: admin to login.
