@@ -131,6 +131,9 @@ We have a backup of a working legacy database, this can be restored by running t
 
 This creates the needed tables for the legacy application, it should begin working if you have everything correctly configured.
 
+If the above command fails to start the needed tables, install and start MySQL workbench, goto file->run sql script, 
+then browse and enter the sql file from .dba/ directory.
+
 # Running Robocode
 
 Once you have all the prerequisites installed and Tomcat is running, go to http://localhost:8080/roboweb to access the application.
