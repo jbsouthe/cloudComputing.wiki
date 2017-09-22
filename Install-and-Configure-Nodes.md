@@ -42,7 +42,8 @@ on node1 only, install a mariadb instance for cluster management, this may or ma
 
 edit /etc/sysconfig/memcached and change 127.0.0.1 to 192.168.1.211 which is node1's IP address
 
-start memcached
+start memcached:
+
     sudo systemctl enable memcached.service
     sudo systemctl start memcached.service
 
