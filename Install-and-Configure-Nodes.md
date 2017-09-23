@@ -18,6 +18,8 @@ Using the documentation provided at https://docs.openstack.org/newton/install-gu
 ### Install NTP daemon on node1
 
     sudo yum install chrony
+    sudo systemctl enable chronyd.service
+    sudo systemctl start chronyd.service
 
 configure it to allow all the other nodes to sync clock from node1, let everyone wander at the rate of node1
 
