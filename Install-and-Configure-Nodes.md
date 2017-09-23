@@ -85,4 +85,9 @@ Our goal here is a pretty simple image to run services and roboweb with tomcat, 
 
 following instructions here: https://docs.openstack.org/newton/install-guide-rdo/neutron-controller-install.html
 
-Some of this may get fun, so I will be more verbose in this section where possible. Some of these notes may not make sense when you first read them, but a certain amount of network knowledge is assumed. We are configuring option 2 which is a little more tricky but allows us to create private networks internal to the cluster.
+Some of this may get fun, so I will be more verbose in this section where possible. Some of these notes may not make sense when you first read them, but a certain amount of network knowledge is assumed. We are configuring option 2 which is a little more tricky but allows us to create private networks internal to the cluster. shared secret is "secret"
+
+### install Network Service on compute nodes 2 and 3
+
+follow option 2 instructions here: https://docs.openstack.org/newton/install-guide-rdo/neutron-compute-install.html
+
