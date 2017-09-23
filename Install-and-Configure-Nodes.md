@@ -81,4 +81,8 @@ followed basic instructions and set the nova user password to ecsadm1n, some of 
 Our goal here is a pretty simple image to run services and roboweb with tomcat, so I made a super simple image using the instructions found at https://docs.openstack.org/newton/install-guide-rdo/nova-compute-install.html. Make sure to follow these instructions completely and read the description for each section before moving on. Why this isn't configured like they instruct out of the box is beyond me. Without these instructions I doubt many teams could get this up and running based on the defaults.
 
 
+## Install Network Service on node1
 
+following instructions here: https://docs.openstack.org/newton/install-guide-rdo/neutron-compute-install.html
+
+Some of this may get fun, so I will be more verbose in this section where possible. Some of these notes may not make sense when you first read them, but a certain amount of network knowledge is assumed.
