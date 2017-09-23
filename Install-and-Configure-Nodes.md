@@ -51,3 +51,18 @@ start memcached:
 
 https://docs.openstack.org/newton/install-guide-rdo/keystone-install.html
 
+This is straight forward, had to troubleshoot a bit, turns out the only change needed was IP address of controller instead of hostname in /etc/httpd/conf/httpd.conf for ServerName directive because node1 isn't in DNS everything else was pretty straight forward. used ecsadm1n as all passwords except the keystone database user which I just left as the capital default password in config instructions.
+
+I also created the demo project and user, we need to follow these instructions as the "admin" userid to make projects, users, and assign users to projects: https://docs.openstack.org/newton/install-guide-rdo/keystone-users.html
+
+## Install Image Service on node1
+
+https://docs.openstack.org/newton/install-guide-rdo/glance-install.html
+
+glance user password in open stack is set to ecsadm1n, otherwise just followed the instructions.
+
+## Install Compute Service on node1
+
+https://docs.openstack.org/newton/install-guide-rdo/nova-controller-install.html
+
+
