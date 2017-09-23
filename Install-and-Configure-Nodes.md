@@ -2,6 +2,15 @@
 
 The steps to install are first to install open stack, then cloud foundary, then bosh
 
+## before you start
+
+Do these steps before you start to help you ensure it all works
+
+### disable iptables firewalls on all nodes
+
+    sudo systemctl stop iptables.service
+    sudo systemctl disable iptables.service
+
 ## open stack
 
 Using the documentation provided at https://docs.openstack.org/newton/install-guide-rdo/index.html
@@ -64,5 +73,11 @@ glance user password in open stack is set to ecsadm1n, otherwise just followed t
 ## Install Compute Service on node1
 
 https://docs.openstack.org/newton/install-guide-rdo/nova-controller-install.html
+
+followed basic instructions and set the nova user password to ecsadm1n, some of the config changes were not intuitive, but everything begins to follow a certain cadence and config went quickly.
+
+### create a compute node on node2, and node3
+
+Our goal here is a pretty simple image to run services and roboweb with tomcat, so I made a super simple image using the instructions found at https://docs.openstack.org/newton/install-guide-rdo/nova-compute-install.html
 
 
