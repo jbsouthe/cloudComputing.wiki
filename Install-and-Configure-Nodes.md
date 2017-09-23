@@ -91,3 +91,49 @@ Some of this may get fun, so I will be more verbose in this section where possib
 
 follow option 2 instructions here: https://docs.openstack.org/newton/install-guide-rdo/neutron-compute-install.html
 
+### Configure provider network service
+
+nameservers:
+
+    nameserver 10.176.92.9
+    nameserver 10.176.67.9
+
+IP address info for provider network dhcp:
+
+    segment 192.168.1.0/24
+    start: 192.168.1.220
+    end: 192.168.1.230
+    gateway: 192.168.1.1 (this is the router)
+
+command to create this segment:
+
+    openstack subnet create --network provider \
+       --allocation-pool start=192.168.1.220,end=192.168.1.230 \
+       --dns-nameserver 10.176.92.9 --gateway 192.168.1.1 \
+       --subnet-range 192.168.1.0/24 provider
+
++-------------------+--------------------------------------+
+| Field             | Value                                |
++-------------------+--------------------------------------+
+| allocation_pools  | 192.168.1.220-192.168.1.230          |
+| cidr              | 192.168.1.0/24                       |
+| created_at        | 2017-09-23T18:34:21Z                 |
+| description       |                                      |
+| dns_nameservers   | 10.176.92.9                          |
+| enable_dhcp       | True                                 |
+| gateway_ip        | 192.168.1.1                          |
+| headers           |                                      |
+| host_routes       |                                      |
+| id                | 8cbbd914-91e5-4066-aa9c-ad70f178e32c |
+| ip_version        | 4                                    |
+| ipv6_address_mode | None                                 |
+| ipv6_ra_mode      | None                                 |
+| name              | provider                             |
+| network_id        | 5feda223-1ef9-4455-9f6b-1a3b5d83f39c |
+| project_id        | 6e057811e4e847878e3a84ebb314e257     |
+| project_id        | 6e057811e4e847878e3a84ebb314e257     |
+| revision_number   | 2                                    |
+| service_types     | []                                   |
+| subnetpool_id     | None                                 |
+| updated_at        | 2017-09-23T18:34:21Z                 |
++-------------------+--------------------------------------+
