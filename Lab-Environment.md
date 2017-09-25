@@ -30,14 +30,14 @@ The following hosts are configured on the lab network for our use:
 
 |Hostname|IP Address|Notes|
 |-----------|-----------|-----------------------------------|
-|node1| 192.168.1.211|Admin port 2222 ssh, Master cluster node|
-|node2| 192.168.1.212|TBD, port 2223 ssh|
-|node3| 192.168.1.213|TBD|
+|node1| 192.168.1.211|Admin port 2222 ssh, Master Cluster Node|
+|node2| 192.168.1.212|Compute Node, port 2223 ssh|
+|node3| 192.168.1.213|Compute Node|
 |node4| 192.168.1.214|TBD|
 |node5| 192.168.1.215|TBD|
 |node6| 192.168.1.216|TBD|
 |node7| 192.168.1.217|TBD|
-|node8| 192.168.1.218|TBD|
+|node8| 192.168.1.218|MYSQL Test Node, POC Node|
 
 ## User ids and Root
 
