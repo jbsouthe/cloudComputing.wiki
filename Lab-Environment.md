@@ -35,8 +35,8 @@ The following hosts are configured on the lab network for our use:
 |node3| 192.168.1.213|Compute Node|
 |node4| 192.168.1.214|TBD|
 |node5| 192.168.1.215|TBD|
-|node6| 192.168.1.216|TBD|
-|node7| 192.168.1.217|TBD|
+|node6| 192.168.1.216|Yielded to another group|
+|node7| 192.168.1.217|Yielded to another group|
 |node8| 192.168.1.218|MYSQL Test Node, POC Node|
 
 ## User ids and Root
