@@ -32,9 +32,9 @@ The following hosts are configured on the lab network for our use:
 |-----------|-----------|-----------------------------------|
 |node1| 192.168.1.211|Admin port 2222 ssh, Master Cluster Node|
 |node2| 192.168.1.212|Compute Node, port 2223 ssh|
-|node3| 192.168.1.213|Compute Node|
+|node3| 192.168.1.213|Missing, lost, perhaps stolen|
 |node4| 192.168.1.214|TBD|
-|node5| 192.168.1.215|TBD|
+|node5| 192.168.1.215|Compute Node|
 |node6| 192.168.1.216|Yielded to another group|
 |node7| 192.168.1.217|Yielded to another group|
 |node8| 192.168.1.218|MYSQL Test Node, POC Node|
