@@ -6,6 +6,11 @@ The steps to install are first to install open stack, then cloud foundary, then 
 
 Do these steps before you start to help you ensure it all works
 
+### admin environment variables
+
+Add this to the .bash_profile and resource:
+
+
 ### disable iptables firewalls on all nodes
 
     sudo systemctl stop iptables.service
