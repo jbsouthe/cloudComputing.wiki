@@ -38,7 +38,7 @@ Create an environment for your Bosh Director deployment
     mkdir bosh-1 && cd bosh-1
     git clone https://github.com/cloudfoundry/bosh-deployment
 
-NOTE: I did not execute the below command yet! These are the [placeholder values provided in the documentation](https://bosh.io/docs/init-openstack.html), we need to replace these with the correct values which I don't know.
+NOTE: I did not execute the below command yet! Some of these values (internal_cidr, _gw, _ip, auth_url, and az) are using the [placeholder values provided in the documentation](https://bosh.io/docs/init-openstack.html), we need to replace these with the correct values which I don't know.
 
     bosh create-env bosh-deployment/bosh.yml \
         --state=state.json \
