@@ -25,3 +25,10 @@ Create [these security rules](https://bosh.io/docs/init-openstack.html) for the 
 Install bosh CLI from [https://bosh.io/docs/cli-v2.html](https://bosh.io/docs/cli-v2.html)
 
 Do NOT install it via `gem` - that version is bosh CLI v1, not CLI v2
+
+Run the following commands to set up bosh's permissions and prerequisites:
+
+    chmod +x ~/Downloads/bosh-cli-*
+    sudo mv ~/Downloads/bosh-cli-* /usr/local/bin/bosh
+    sudo yum install gcc gcc-c++ ruby ruby-devel mysql-devel postgresql-devel postgresql-libs sqlite-devel libxslt-devel libxml2-devel patch openssl
+    gem install yajl-ruby
