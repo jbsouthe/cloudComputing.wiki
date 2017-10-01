@@ -15,10 +15,10 @@ Create a [security group](https://docs.openstack.org/python-openstackclient/late
 
 Create [these security rules](https://bosh.io/docs/init-openstack.html for the bosh security group
 
-    openstack security group rule create --remote-ip 0.0.0.0/0 --dst-port 22 --protocol tcp --ingress --ethertype IPv4 --description "SSH access from CLI"
-    openstack security group rule create --remote-ip 0.0.0.0/0 --dst-port 6868 --protocol tcp --ingress --ethertype IPv4 --description "BOSH Agent access from CLI"
-    openstack security group rule create --remote-ip 0.0.0.0/0 --dst-port 25555 --protocol tcp --ingress --ethertype IPv4 --description "BOSH Director access from CLI"
-    openstack security group rule create --remote-ip 0.0.0.0/0 --protocol tcp --egress --ethertype IPv4
-    openstack security group rule create --remote-ip ::/0--protocol tcp --egress --ethertype IPv6
-    openstack security group rule create --remote-group bosh --dst-port 1-65535 --protocol tcp --ingress --ethertype IPv4 --description "Management and data access"
+    openstack security group rule create --src-ip 0.0.0.0/0 --dst-port 22 --protocol tcp --ingress --ethertype IPv4
+    openstack security group rule create --src-ip 0.0.0.0/0 --dst-port 6868 --protocol tcp --ingress --ethertype IPv4
+    openstack security group rule create --src-ip 0.0.0.0/0 --dst-port 25555 --protocol tcp --ingress --ethertype IPv4
+    openstack security group rule create --src-ip 0.0.0.0/0 --protocol tcp --egress --ethertype IPv4
+    openstack security group rule create --src-ip ::/0--protocol tcp --egress --ethertype IPv6
+    openstack security group rule create --src-group bosh --dst-port 1-65535 --protocol tcp --ingress --ethertype IPv4
     
