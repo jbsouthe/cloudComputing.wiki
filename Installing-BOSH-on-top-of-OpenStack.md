@@ -13,7 +13,7 @@ Create a [security group](https://docs.openstack.org/python-openstackclient/late
 
     openstack security group create bosh
 
-Create [these security rules](https://bosh.io/docs/init-openstack.html for the bosh security group
+Create [these security rules](https://bosh.io/docs/init-openstack.html) for the bosh security group
 
     openstack security group rule create --src-ip 0.0.0.0/0 --dst-port 22 --protocol tcp --ingress --ethertype IPv4 bosh
     openstack security group rule create --src-ip 0.0.0.0/0 --dst-port 6868 --protocol tcp --ingress --ethertype IPv4 bosh
