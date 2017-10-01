@@ -32,3 +32,30 @@ Run the following commands to set up bosh's permissions and prerequisites:
     sudo mv ~/Downloads/bosh-cli-* /usr/local/bin/bosh
     sudo yum install gcc gcc-c++ ruby ruby-devel mysql-devel postgresql-devel postgresql-libs sqlite-devel libxslt-devel libxml2-devel patch openssl
     gem install yajl-ruby
+
+Create an environment for your Bosh Director deployment
+
+    mkdir bosh-1 && cd bosh-1
+    git clone https://github.com/cloudfoundry/bosh-deployment
+
+NOTE: I did not execute the below command yet! These are the [placeholder values provided in the documentation](https://bosh.io/docs/init-openstack.html), we need to replace these with the correct values which I don't know.
+
+    bosh create-env bosh-deployment/bosh.yml \
+        --state=state.json \
+        --vars-store=creds.yml \
+        -o bosh-deployment/openstack/cpi.yml \
+        -v director_name=bosh-1 \
+        -v internal_cidr=10.0.0.0/24 \
+        -v internal_gw=10.0.0.1 \
+        -v internal_ip=10.0.0.6 \
+        -v auth_url=test \
+        -v az=test \
+        -v default_key_name=test \
+        -v default_security_groups=[test] \
+        -v net_id=test \
+        -v openstack_password=test \
+        -v openstack_username=test \
+        -v openstack_domain=test \
+        -v openstack_project=test \
+        -v private_key=test \
+        -v region=test
