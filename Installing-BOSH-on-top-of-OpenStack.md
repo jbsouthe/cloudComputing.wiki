@@ -52,9 +52,9 @@ NOTE: I did not execute the below command yet! These are the [placeholder values
         -v az=test \
         -v default_key_name=bosh \
         -v default_security_groups=[bosh] \
-        -v net_id=test \
+        -v net_id=aefbd984-933a-496f-853c-3ce5ffa26548 \
         -v openstack_password=ecsadm1n \
-        -v openstack_username=test \
+        -v openstack_username=admin \
         -v openstack_domain=default \
         -v openstack_project=service \
         -v private_key=bosh.pem \
