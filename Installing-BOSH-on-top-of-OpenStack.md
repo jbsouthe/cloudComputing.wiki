@@ -21,4 +21,7 @@ Create [these security rules](https://bosh.io/docs/init-openstack.html) for the 
     openstack security group rule create --src-ip 0.0.0.0/0 --protocol tcp --egress --ethertype IPv4 bosh
     openstack security group rule create --src-ip ::/0 --protocol tcp --egress --ethertype IPv6 bosh
     openstack security group rule create --src-group bosh --dst-port 1:65535 --protocol tcp --ingress --ethertype IPv4 bosh
-    
+
+Install bosh CLI from [https://bosh.io/docs/cli-v2.html](https://bosh.io/docs/cli-v2.html)
+
+Do NOT install it via `gem` - that version is bosh CLI v1, not CLI v2
