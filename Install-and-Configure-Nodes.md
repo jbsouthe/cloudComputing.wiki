@@ -1,3 +1,5 @@
+We are using the Newton release of Openstack
+
 # Installing the cloud servers
 
 The steps to install are first to install open stack, then cloud foundary, then bosh
