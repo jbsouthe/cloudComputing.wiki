@@ -200,6 +200,7 @@ Create an environment for your Bosh Director deployment
     mkdir bosh-1
     cd bosh-1
     git clone https://github.com/cloudfoundry/bosh-deployment
+    mv bosh.pem bosh-1/bosh-deployment
 
 NOTE: I did not execute the below command yet! Some of these values (az) are using the [placeholder values provided in the documentation](https://bosh.io/docs/init-openstack.html), we need to replace these with the correct values which I don't know.
 
@@ -224,3 +225,7 @@ NOTE: I did not execute the below command yet! Some of these values (az) are usi
         -v private_key=bosh.pem \
         -v region=RegionOne
         -v az=test
+
+Returns error:
+
+    CPI 'create_stemcell' method responded with error: CmdError{"type":"Bosh::Clouds::CloudError","message":"Unable to connect to the OpenStack Image Service API: Expected([201]) \u003c=\u003e Actual(401 Unauthorized)\nexcon.error.response\n  :body          =\u003e \"{\\\"error\\\": {\\\"message\\\": \\\"The request you have made requires authentication.\\\", \\\"code\\\": 401, \\\"title\\\": \\\"Unauthorized\\\"}}\"\n  :cookies       =\u003e [\n  ]\n  :headers       =\u003e {\n    \"Content-Length\"         =\u003e \"114\"\n    \"Content-Type\"           =\u003e \"application/json\"\n    \"Date\"                   =\u003e \"Sat, 07 Oct 2017 19:32:41 GMT\"\n    \"Server\"                 =\u003e \"Apache/2.4.6 (CentOS) mod_wsgi/3.4 Python/2.7.5\"\n    \"Vary\"                   =\u003e \"X-Auth-Token\"\n    \"WWW-Authenticate\"       =\u003e \"Keystone uri=\\\"http://192.168.1.211:35357\\\"\"\n    \"x-openstack-request-id\" =\u003e \"req-439e0b79-a340-496e-96d3-a35992d9a316\"\n  }\n  :host          =\u003e \"192.168.1.211\"\n  :local_address =\u003e \"192.168.1.211\"\n  :local_port    =\u003e 46784\n  :path          =\u003e \"/v3/auth/tokens\"\n  :port          =\u003e 35357\n  :reason_phrase =\u003e \"Unauthorized\"\n  :remote_ip     =\u003e \"192.168.1.211\"\n  :status        =\u003e 401\n  :status_line   =\u003e \"HTTP/1.1 401 Unauthorized\\r\\n\"\n. Check task debug log for details.","ok_to_retry":false}
