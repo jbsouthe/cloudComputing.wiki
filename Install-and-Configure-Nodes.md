@@ -204,7 +204,7 @@ Create an environment for your Bosh Director deployment
 
 NOTE: I did not execute the below command yet! Some of these values (az) are using the [placeholder values provided in the documentation](https://bosh.io/docs/init-openstack.html), we need to replace these with the correct values which I don't know.
 
-[Deploy the Bosh Director](https://bosh.io/docs/init-openstack.html)
+[Deploy the Bosh Director](https://bosh.io/docs/init-openstack.html) (See more info about the `bosh create-env` command [here](https://bosh.io/docs/cli-v2#create-env))
 
     bosh create-env bosh-deployment/bosh.yml \
         --state=state.json \
