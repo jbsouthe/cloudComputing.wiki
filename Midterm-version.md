@@ -26,6 +26,9 @@ A bit of an inventory:
 
 TODO
 
+nat network interface with ip address range 192.168.5.0/24 
+nat port forward note: 192.168.1.2##:8080 -> 192.168.5.100:8080 on each node running the app
+
 ## Node 8
 
 ### Mysql
