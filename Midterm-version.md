@@ -29,6 +29,15 @@ TODO
 nat network interface with ip address range 192.168.5.0/24 
 nat port forward note: 192.168.1.2##:8080 -> 192.168.5.1:8080 on each node running the app
 
+BoshLite director ip address is 192.168.56.100
+
+```
+bosh -e 192.168.56.100 -d cf deploy cf-deployment.yml \
+    -o operations/bosh-lite.yml \
+    --vars-store deployment-vars.yml \
+    -v system_domain=bosh-lite.com
+```
+
 ## Node 8
 
 ### Mysql
