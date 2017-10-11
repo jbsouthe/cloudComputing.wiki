@@ -2,9 +2,9 @@
 
 Literally just follow [this guide](https://banck.net/2017/03/deploying-cloud-foundry-virtualbox-using-bosh-cli-v2/), replacing the directories he uses with your own. I set the bosh-deployment, cf-deployment, and vbox directories inside a directory called workspace_temp.
 
-# Deploying an App on Cloud Foundry
+# Deploying an App on Cloud Foundry (using official documentation)
 
-I haven't actually done this yet - these are just my notes that will hopefully be useful for myself or whoever else decides to do this.
+I haven't actually done this yet - these are just my notes that will hopefully be useful for myself or whoever else decides to do this. **I recommend skipping this section, the next section is better. Come back to this one if you decide that you would rather look at the official documentation than a well-written blog post.**
 
 To deploy our app, we need to have Robocode on our node (currently, it is in `~/workspace_temp/cloudComputing` on node5). We then need to create a manifest.yml file in the previously mentioned directory. Details can be found [here](https://docs.cloudfoundry.org/devguide/deploy-apps/manifest.html).
 
@@ -19,3 +19,9 @@ Looks like we may need to specify the [Java buildpack](https://docs.cloudfoundry
 [This guy](https://developer.ibm.com/answers/questions/11149/can-apache-tomcat-be-deployed-using-cloud-foundry-standalone-framework-in-bluemix.html) says he was able to get a Tomcat app deployed on Cloud Foundry, so we should look into his configuration.
 
 [This link](https://docs.cloudfoundry.org/buildpacks/java/getting-started-deploying-apps/index.html) supposedly is useful for Spring, Grails, or Ratpack, but I don't believe we are using any of those technologies.
+
+# Deploying a Tomcat App on Cloud Foundry (using [this blog post](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html))
+
+Follow [these](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html) instructions. I am currently running through this blog post in the directory `~/workspace_temp/apache-tomcat-7.0.82`.
+
+They work for me until I get to the end of Section 2, at which point I get the error `java.lang.ClassNotFoundException: tomcat7.Servlet3`. You can see the log messages in `~/workspace_temp/apache0tomcat-7.0.82/logs/localhost.2017-10-11.log`.
