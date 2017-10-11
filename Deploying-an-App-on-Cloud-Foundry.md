@@ -4,7 +4,7 @@ Literally just follow [this guide](https://banck.net/2017/03/deploying-cloud-fou
 
 # Deploying an App on Cloud Foundry (using official documentation)
 
-I haven't actually done this yet - these are just my notes that will hopefully be useful for myself or whoever else decides to do this. **I recommend skipping this section, the next section is better. Come back to this one if you decide that you would rather look at the official documentation than a well-written blog post.**
+**I recommend skipping this section, the next section is better. Come back to this one if you decide that you would rather look at the official documentation than a well-written blog post.**
 
 To deploy our app, we need to have Robocode on our node (currently, it is in `~/workspace_temp/cloudComputing` on node5). We then need to create a manifest.yml file in the previously mentioned directory. Details can be found [here](https://docs.cloudfoundry.org/devguide/deploy-apps/manifest.html).
 
