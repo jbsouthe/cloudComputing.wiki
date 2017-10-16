@@ -31,3 +31,13 @@ Turns out you need to deploy Tomcat servlets as follows:
     javac -cp .;~/workspace_temp2/apache-tomcat-7.0.82/lib/servlet-api.jar Servlet3.java
 
 The documentation is unclear whether `Servlet3.java` should be located in `~/apache-tomcat-7.0.67/webapps/ROOT/tomcat7` or in `~/apache-tomcat-7.0.67/webapps/ROOT/WEB-INF/classes/tomcat7`. The second makes more sense since we need to use the `web.xml` file in `WEB-INF`, so I'm going with that.
+
+If you attempt to run `cf push mytomcat` in the `ROOT` Directory, you will get the following error
+
+    Cannot calculate JVM memory configuration: There is insufficient memory remaining for heap. Memory limit 256M is less than allocated memory 654476K (-XX:ReservedCodeCacheSize=240M, -XX:MaxDirectMemorySize=10M, -XX:MaxMetaspaceSize=75948K, -XX:CompressedClassSpaceSize=15328K, -Xss1M * 300 threads)
+
+To solve this, you have to create a `manifest.yml` file in ROOT that allocates at least 1 GB of memory, as shown below:
+
+    applications:
+    - name: mytomcat
+      memory: 1024M
