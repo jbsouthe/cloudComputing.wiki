@@ -37,3 +37,5 @@ To solve this, you have to create a `manifest.yml` file in `ROOT` that allocates
       memory: 1024M
 
 To deploy the application, go to the `~/workspace_temp/apache-tomcat-7.0.82/webapps/ROOT` directory and run `cf push mytomcat`.
+
+However, I don't know how to view the program. I assume we would go to `http://localhost:8082/Servlet3`, but that doesn't work. `http://localhost:8082` doesn't work either.
