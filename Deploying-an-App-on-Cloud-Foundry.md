@@ -24,20 +24,16 @@ Looks like we may need to specify the [Java buildpack](https://docs.cloudfoundry
 
 Follow [these](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html) instructions. I am currently running through this blog post in the directory `~/workspace_temp2/apache-tomcat-7.0.82`.
 
-They work for me until I get to the end of Section 2, at which point I get the error `java.lang.ClassNotFoundException: tomcat7.Servlet3`. You can see the log messages in `~/workspace_temp/apache0tomcat-7.0.82/logs/localhost.2017-10-11.log`.
+The tutorial is unclear whether `Servlet3.java` should be located in `~/apache-tomcat-7.0.67/webapps/ROOT/tomcat7` or in `~/apache-tomcat-7.0.67/webapps/ROOT/WEB-INF/classes/tomcat7`. The second makes more sense since we need to use the `web.xml` file in `WEB-INF`, so I'm going with that.
 
-Turns out you need to deploy Tomcat servlets as follows:
-
-    javac -cp .;~/workspace_temp2/apache-tomcat-7.0.82/lib/servlet-api.jar Servlet3.java
-
-The documentation is unclear whether `Servlet3.java` should be located in `~/apache-tomcat-7.0.67/webapps/ROOT/tomcat7` or in `~/apache-tomcat-7.0.67/webapps/ROOT/WEB-INF/classes/tomcat7`. The second makes more sense since we need to use the `web.xml` file in `WEB-INF`, so I'm going with that.
-
-If you attempt to run `cf push mytomcat` in the `ROOT` Directory, you will get the following error
+If you attempt to run `cf push mytomcat` in the `ROOT` Directory, you may get the following error
 
     Cannot calculate JVM memory configuration: There is insufficient memory remaining for heap. Memory limit 256M is less than allocated memory 654476K (-XX:ReservedCodeCacheSize=240M, -XX:MaxDirectMemorySize=10M, -XX:MaxMetaspaceSize=75948K, -XX:CompressedClassSpaceSize=15328K, -Xss1M * 300 threads)
 
-To solve this, you have to create a `manifest.yml` file in ROOT that allocates [at least 1 GB of memory](https://blogs.sap.com/2017/07/25/cloud-foundry-java-buildpack-version-4.3/), as shown below:
+To solve this, you have to create a `manifest.yml` file in `ROOT` that allocates [at least 1 GB of memory](https://blogs.sap.com/2017/07/25/cloud-foundry-java-buildpack-version-4.3/), as shown below:
 
     applications:
     - name: mytomcat
       memory: 1024M
+
+To deploy the application, go to the `~/workspace_temp/apache-tomcat-7.0.82/webapps/ROOT` directory and run `cf push mytomcat`.
