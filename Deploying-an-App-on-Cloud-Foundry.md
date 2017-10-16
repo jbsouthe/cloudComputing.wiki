@@ -36,7 +36,7 @@ If you attempt to run `cf push mytomcat` in the `ROOT` Directory, you will get t
 
     Cannot calculate JVM memory configuration: There is insufficient memory remaining for heap. Memory limit 256M is less than allocated memory 654476K (-XX:ReservedCodeCacheSize=240M, -XX:MaxDirectMemorySize=10M, -XX:MaxMetaspaceSize=75948K, -XX:CompressedClassSpaceSize=15328K, -Xss1M * 300 threads)
 
-To solve this, you have to create a `manifest.yml` file in ROOT that allocates at least 1 GB of memory, as shown below:
+To solve this, you have to create a `manifest.yml` file in ROOT that allocates [at least 1 GB of memory](https://blogs.sap.com/2017/07/25/cloud-foundry-java-buildpack-version-4.3/), as shown below:
 
     applications:
     - name: mytomcat
