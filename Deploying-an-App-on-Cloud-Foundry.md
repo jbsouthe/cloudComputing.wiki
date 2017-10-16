@@ -22,7 +22,7 @@ Looks like we may need to specify the [Java buildpack](https://docs.cloudfoundry
 
 # Deploying a Tomcat App on Cloud Foundry (using [this blog post](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html))
 
-Follow [these](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html) instructions. I am currently running through this blog post in the directory `~/workspace_temp2/apache-tomcat-7.0.82`.
+Follow [these](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html) instructions. I am currently running through this blog post in the directory `~/workspace_temp/apache-tomcat-7.0.82`.
 
 The tutorial is unclear whether `Servlet3.java` should be located in `~/apache-tomcat-7.0.67/webapps/ROOT/tomcat7` or in `~/apache-tomcat-7.0.67/webapps/ROOT/WEB-INF/classes/tomcat7`. The second makes more sense since we need to use the `web.xml` file in `WEB-INF`, so I'm going with that.
 
