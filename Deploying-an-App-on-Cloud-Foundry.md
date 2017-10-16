@@ -26,6 +26,8 @@ Follow [these](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cl
 
 The tutorial is unclear whether `Servlet3.java` should be located in `~/apache-tomcat-7.0.67/webapps/ROOT/tomcat7` or in `~/apache-tomcat-7.0.67/webapps/ROOT/WEB-INF/classes/tomcat7`. The second makes more sense since we need to use the `web.xml` file in `WEB-INF`, so I'm going with that.
 
+To deploy the application, go to the `~/workspace_temp/apache-tomcat-7.0.82/webapps/ROOT` directory and run `cf push mytomcat`.
+
 If you attempt to run `cf push mytomcat` in the `ROOT` Directory, you may get the following error
 
     Cannot calculate JVM memory configuration: There is insufficient memory remaining for heap. Memory limit 256M is less than allocated memory 654476K (-XX:ReservedCodeCacheSize=240M, -XX:MaxDirectMemorySize=10M, -XX:MaxMetaspaceSize=75948K, -XX:CompressedClassSpaceSize=15328K, -Xss1M * 300 threads)
@@ -36,6 +38,8 @@ To solve this, you have to create a `manifest.yml` file that allocates [at least
     - name: mytomcat
       memory: 1024M
 
-To deploy the application, go to the `~/workspace_temp/apache-tomcat-7.0.82/webapps/ROOT` directory and run `cf push mytomcat`.
+Another error you might run into is `bash: bin/startup.sh: No such file or directory`. This is a stupid error that has to do with Cloud Foundry's cache messing up. To fix this, simply run `cf delete mytomcat` and then `cf push mytomcat`.
 
-However, I don't know how to view the program. The [`VCAP_APP_PORT`](https://docs.run.pivotal.io/devguide/deploy-apps/environment-variable.html#PORT) is 8080 (defined in `bin/catalina.sh`). I assume we would go to `https://192.168.1.1/8080/Servlet3`, but that doesn't work. Recall that 192.168.1.1 is the [gateway IP](https://github.com/jbsouthe/cloudComputing/wiki/Install-and-Configure-Nodes) to our Bosh director.
+## How to view the Tomcat application
+
+I don't know how to view the program. The [`VCAP_APP_PORT`](https://docs.run.pivotal.io/devguide/deploy-apps/environment-variable.html#PORT) is 8080 (defined in `bin/catalina.sh`). I assume we would go to `https://192.168.1.1/8080/Servlet3`, but that doesn't work. Recall that 192.168.1.1 is the [gateway IP](https://github.com/jbsouthe/cloudComputing/wiki/Install-and-Configure-Nodes) to our Bosh director.
