@@ -38,4 +38,4 @@ To solve this, you have to create a `manifest.yml` file that allocates [at least
 
 To deploy the application, go to the `~/workspace_temp/apache-tomcat-7.0.82/webapps/ROOT` directory and run `cf push mytomcat`.
 
-However, I don't know how to view the program. The [`VCAPA_APP_PORT`](https://docs.run.pivotal.io/devguide/deploy-apps/environment-variable.html#PORT) is 8080 (defined in `bin/catalina.sh`). I assume we would go to `https://192.168.1.1/8080/Servlet3`, but that doesn't work. Recall that 192.168.1.1 is the [gateway IP](https://github.com/jbsouthe/cloudComputing/wiki/Install-and-Configure-Nodes) to our Bosh director.
+However, I don't know how to view the program. The [`VCAP_APP_PORT`](https://docs.run.pivotal.io/devguide/deploy-apps/environment-variable.html#PORT) is 8080 (defined in `bin/catalina.sh`). I assume we would go to `https://192.168.1.1/8080/Servlet3`, but that doesn't work. Recall that 192.168.1.1 is the [gateway IP](https://github.com/jbsouthe/cloudComputing/wiki/Install-and-Configure-Nodes) to our Bosh director.
