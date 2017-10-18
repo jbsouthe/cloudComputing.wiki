@@ -26,10 +26,16 @@ Another error you might run into is `bash: bin/startup.sh: No such file or direc
 
 ## How to view the Tomcat application
 
-I don't know how to view the program. The [`VCAP_APP_PORT`](https://docs.run.pivotal.io/devguide/deploy-apps/environment-variable.html#PORT) is 8080 (defined in `bin/catalina.sh`). I assume we would go to `https://192.168.1.1/8080/Servlet3`, but that doesn't work. Recall that 192.168.1.1 is the [gateway IP](https://github.com/jbsouthe/cloudComputing/wiki/Install-and-Configure-Nodes) to our Bosh director.
+https://mytomcat.bosh-lite.com/servlets/servlet/example
+
+Note: this doesn't work for some reason. It *does* work if deployed locally (http://localhost:8081/servlets/servlet/example).
 
 # Deploying Roboweb on Cloud Foundry
 
 Just follow the above instructions, but in `~/cloudComputing/apache-tomcat-7.0.81` instead.
 
 I have already done so. To deploy Roboweb on Cloud Foundry, simply run `cf push` in `/home/admin/cloudComputing/apache-tomcat-7.0.81/webapps/ROOT`.
+
+https://roboweb.bosh-lite.com/roboweb
+
+Note: this doesn't work for some reason. It *does* work if deployed locally (http://localhost:8080/roboweb).
