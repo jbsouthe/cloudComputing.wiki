@@ -10,7 +10,7 @@ The tutorial is unclear whether `Servlet3.java` should be located in `~/apache-t
 
 To deploy the application, go to the `~/workspace_temp/apache-tomcat2/webapps/ROOT` directory and run `cf push mytomcat`.
 
-If you attempt to run `cf push mytomcat` in the `ROOT` Directory, you may get the following error
+You may get the following error
 
     Cannot calculate JVM memory configuration: There is insufficient memory remaining for heap. Memory limit 256M is less than allocated memory 654476K (-XX:ReservedCodeCacheSize=240M, -XX:MaxDirectMemorySize=10M, -XX:MaxMetaspaceSize=75948K, -XX:CompressedClassSpaceSize=15328K, -Xss1M * 300 threads)
 
