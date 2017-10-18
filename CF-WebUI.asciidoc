@@ -4,7 +4,7 @@
 
     Below are the steps to deploy CF WebUI as an app on Cloud Foundry:
     1. Clone the project -
-       `$ git clone https://github.com/icclab/cf-webui.git`
+       `git clone https://github.co`$ m/icclab/cf-webui.git`
 
     2. Change directory to cf-webui -
        `$ cd cf-webui`
