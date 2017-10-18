@@ -2,7 +2,7 @@
 
 Literally just follow [this guide](https://banck.net/2017/03/deploying-cloud-foundry-virtualbox-using-bosh-cli-v2/), replacing the directories he uses with your own. I set the bosh-deployment, cf-deployment, and vbox directories inside a directory called workspace_temp.
 
-# Deploying a Tomcat App on Cloud Foundry (using [this blog post](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html))
+# Deploying a Hello World Tomcat App on Cloud Foundry (using [this blog post](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html))
 
 Follow [these](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html) instructions. I am currently running through this blog post in the directory `~/workspace_temp/apache-tomcat`.
 
@@ -27,3 +27,9 @@ Another error you might run into is `bash: bin/startup.sh: No such file or direc
 ## How to view the Tomcat application
 
 I don't know how to view the program. The [`VCAP_APP_PORT`](https://docs.run.pivotal.io/devguide/deploy-apps/environment-variable.html#PORT) is 8080 (defined in `bin/catalina.sh`). I assume we would go to `https://192.168.1.1/8080/Servlet3`, but that doesn't work. Recall that 192.168.1.1 is the [gateway IP](https://github.com/jbsouthe/cloudComputing/wiki/Install-and-Configure-Nodes) to our Bosh director.
+
+# Deploying Roboweb on Cloud Foundry
+
+Just follow the above instructions, but in `~/cloudComputing/apache-tomcat-7.0.81` instead.
+
+I have already done so. To deploy Roboweb on Cloud Foundry, simply run `cf push` in `/home/admin/cloudComputing/apache-tomcat-7.0.81/webapps/ROOT`.
