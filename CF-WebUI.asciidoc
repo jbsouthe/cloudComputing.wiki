@@ -1,4 +1,4 @@
-    CF WebUI is web front-end for Cloud Foundry. 
+    CF WebUI is a web front-end for Cloud Foundry. 
 
     You can get an overview of this GUI on https://icclab.github.io/cf-webui/ web page.
 
