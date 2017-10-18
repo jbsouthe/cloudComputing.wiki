@@ -28,8 +28,6 @@ Another error you might run into is `bash: bin/startup.sh: No such file or direc
 
 https://mytomcat.bosh-lite.com/servlets/servlet/example
 
-Note: this doesn't work for some reason. It *does* work if deployed locally (http://localhost:8081/servlets/servlet/example).
-
 # Deploying Roboweb on Cloud Foundry
 
 Just follow the above instructions, but in `~/cloudComputing/apache-tomcat-7.0.81` instead.
