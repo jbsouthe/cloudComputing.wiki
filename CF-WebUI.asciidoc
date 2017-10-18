@@ -44,4 +44,9 @@
       cf-webui          started           1/1         128M     1G     cf-webui.bosh-lite.com, console-cf-webui-antienzymatic-chronicle.bosh-lite.com
 
 
+Adding Users: (cloudfoundry is our "org" and development is our "space")
 
+    cf create-user <username> <password>
+    cf set-space-role <username> cloudfoundry development <role>
+
+Passwords for admin, developer, and auditor are admin, developer, and auditor
