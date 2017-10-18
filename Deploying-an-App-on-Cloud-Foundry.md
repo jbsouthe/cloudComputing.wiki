@@ -8,6 +8,8 @@ Follow [these](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cl
 
 The tutorial is unclear whether `Servlet3.java` should be located in `~/apache-tomcat/webapps/ROOT/tomcat7` or in `~/apache-tomcat/webapps/ROOT/WEB-INF/classes/tomcat7`. The second makes more sense since we need to use the `web.xml` file in `WEB-INF`, so I'm going with that.
 
+To compile `Servlet3.java`, run `javac -cp ~/cloudComputing/apache-tomcat-7.0.81/lib/servlet-api.jar Servlet3.java`.
+
 To deploy the application, go to the `~/workspace_temp/apache-tomcat2/webapps/ROOT` directory and run `cf push mytomcat`.
 
 You may get the following error
