@@ -10,7 +10,7 @@ go to `/home/admin/workspace_temp/apache-tomcat/webapps/ROOT`
 
 run `cf push`
 
-go to mytomcat.bosh-lite.com
+go to mytomcat.bosh-lite.com/servlets/servlet/example
 
 ## LONGER EXPLANATION
 
