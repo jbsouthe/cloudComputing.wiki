@@ -3,6 +3,7 @@
 Literally just follow [this guide](https://banck.net/2017/03/deploying-cloud-foundry-virtualbox-using-bosh-cli-v2/), replacing the directories he uses with your own. I set the bosh-deployment, cf-deployment, and vbox directories inside a directory called workspace_temp.
 
 Username: admin
+
 Password: kye7crd6x2tp6cj9ldgh
 
 # Deploying a Hello World Tomcat App on Cloud Foundry (using [this blog post](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html))
