@@ -46,8 +46,6 @@ https://mytomcat.bosh-lite.com/servlets/servlet/example
 
 Just follow the above instructions, but in `~/cloudComputing/apache-tomcat-7.0.81` instead.
 
-I have already done so. To deploy Roboweb on Cloud Foundry, simply run `cf push` in `/home/admin/cloudComputing/apache-tomcat-7.0.81/webapps/ROOT`.
+I have already done so. To deploy Roboweb on Cloud Foundry, simply run `cf push` in `/home/admin/apache-tomcat-7.0.81/webapps/roboweb`.
 
 https://roboweb.bosh-lite.com/roboweb
-
-Note: this doesn't work for some reason. It *does* work if deployed locally (http://localhost:8080/roboweb).
