@@ -1,1 +1,7 @@
 /home/admin/apache-tomcat-7.0.81/webapps/roboweb/RoboCode-Applet/fwdforce_com/appweb/src/robocode
+
+1. scoring mechanism
+2. provide routing mechanism, done, but needs to be documented
+3. protection of URL & Database with authentication and partitioning in DB
+4. Multi-tenant Access Control, some shared access; each tenant needs role hierarchy and access control
+
