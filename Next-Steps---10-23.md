@@ -4,4 +4,5 @@
 2. provide routing mechanism, done, but needs to be documented
 3. protection of URL & Database with authentication and partitioning in DB
 4. Multi-tenant Access Control, some shared access; each tenant needs role hierarchy and access control
-
+5. Add user authentication to app based on UAA (rather than our own user authentication layer)
+6. Create a "design doc/diagram" visualizing the above points, as well as the routing and role hierarchy (finished)
