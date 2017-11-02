@@ -23,7 +23,7 @@ go to mytomcat.bosh-lite.com/servlets/servlet/example
 
 ## LONGER EXPLANATION
 
-Follow [these](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html) instructions. I am currently running through this blog post in the directory `~/workspace_temp/apache-tomcat`.
+I followed [these](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html) instructions in the directory `~/workspace_temp/apache-tomcat`.
 
 The tutorial is unclear whether `Servlet3.java` should be located in `~/apache-tomcat/webapps/ROOT/tomcat7` or in `~/apache-tomcat/webapps/ROOT/WEB-INF/classes/tomcat7`. The second makes more sense since we need to use the `web.xml` file in `WEB-INF`, so I'm going with that.
 
