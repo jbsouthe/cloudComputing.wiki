@@ -10,6 +10,8 @@ To deploy Bosh, Cloud Foundry, and/or a Hello World or Roboweb app on Cloud Foun
 
 To deploy the Cloud Foundry Web UI, go [here](https://github.com/jbsouthe/cloudComputing/wiki/CF-WebUI)
 
+[This](https://github.com/jbsouthe/cloudComputing/wiki/User-and-Resource-Access-Model) describes a sample access control model.
+
 
 # Next Steps
 1. Need to make sure external accesses using url directly is impossible. URL & Database need to be protected with authentication and partitioning in DB
