@@ -10,7 +10,15 @@ directories containing a collection of bosh and cf manifests used for deployment
 
 ## cf-helloworld
 
-The helloworld application. To deploy, go to this directory and run `cf push`
+The helloworld application. To deploy, go to this directory and run `cf push`. Then navigate to `http://cf-helloworld.bosh-lite.com/`
+
+## apache-tomcat
+
+The sample apache tincat application. To deploy, go to `apache-tomcat/webapps/ROOT` and run `cf push`. Then navigate to `http://mytomcat.bosh-lite.com/servlets/servlet/example`
+
+## cloudComputing
+
+The Roboweb application. To deploy, go to 
 
 # ~/deployments/vbox
 
