@@ -18,7 +18,7 @@ The sample apache tincat application. To deploy, go to `apache-tomcat/webapps/RO
 
 ## cloudComputing
 
-The Roboweb application. To deploy, go to 
+The Roboweb application. To deploy, go to `cloudComputing/apache-tomcat-7.0.81/webapps/roboweb` and run `cf push`. Then navigate to `http://cloud-computing.bosh-lite.com/`
 
 # ~/deployments/vbox
 
