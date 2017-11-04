@@ -19,7 +19,7 @@ Whenever you add a new file or directory, we'd love if you could add it to our [
 
 [This](https://github.com/jbsouthe/cloudComputing/wiki/Deploying-on-Cloud-Foundry) explains how to deploy Bosh and Cloud Foundry. It also explains how to set up a Hello World or Roboweb app on Cloud Foundry.
 
-[This]((https://github.com/jbsouthe/cloudComputing/wiki/CF-WebUI) explains how to deploy the Cloud Foundry Web UI.
+[This](https://github.com/jbsouthe/cloudComputing/wiki/CF-WebUI) explains how to deploy the Cloud Foundry Web UI.
 
 [This](https://github.com/jbsouthe/cloudComputing/wiki/User-and-Resource-Access-Model) describes a sample access control model.
 
