@@ -4,8 +4,14 @@ run this script to install and deploy a new instance of bosh and cloud foundry i
 
 # ~/workspace
 
-contains `bosh_deployment` and `cf_deployments`, directories containing a collection of bosh and cf manifests used for deployment.
+## bosh_deployment and cf_deployment
+
+directories containing a collection of bosh and cf manifests used for deployment
+
+## cf-helloworld
+
+The helloworld application. To deploy, go to this directory and run `cf push`
 
 # ~/deployments/vbox
 
-contains ____
+contains stuff needed to run virtual box
