@@ -18,9 +18,11 @@ To deploy a Bosh director:
 
     bosh create-env bosh-deployment/bosh.yml --state ~/deployments/vbox/state.json -o bosh-deployment/virtualbox/cpi.yml  -o bosh-deployment/virtualbox/outbound-network.yml -o bosh-deployment/bosh-lite.yml -o bosh-deployment/bosh-lite-runc.yml -o bosh-deployment/jumpbox-user.yml --vars-store deployments/vbox/creds.yml  -v director_name="Bosh Lite Director" -v internal_ip=192.168.50.6   -v internal_gw=192.168.50.1   -v internal_cidr=192.168.50.0/24 -v outbound_network_name=NatNetwork
 
-Username: admin
 
-Password: kye7crd6x2tp6cj9ldgh
+# Deploying a Hello World App on Cloud Foundry
+
+go to `~/workspace/cf-helloworld` and run `cf push`
+
 
 # Deploying a Hello World Tomcat App on Cloud Foundry (using [this blog post](http://nanduni.blogspot.com/2016/01/deploying-tomcat-server-in-cloud-foundry.html))
 
