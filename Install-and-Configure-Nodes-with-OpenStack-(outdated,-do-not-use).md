@@ -1,4 +1,4 @@
-*NOTE: We are no longer using Openstack, so these commands are not currently relevant to our application.*
+***NOTE: We are no longer using Openstack, so these commands are not currently relevant to our application.***
 
 We are using the Newton release of Openstack
 
