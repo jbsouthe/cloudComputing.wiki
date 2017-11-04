@@ -6,21 +6,22 @@ Please try to make your documentation readable and re-usable. Don't just dump lo
 
 If you are trying to read a wiki page and have no clue WTF it's saying, send a Whatsapp message to the author.
 
+
 # Overview of the Wiki
 
 [This](https://github.com/jbsouthe/cloudComputing/wiki/Directory-Structure) explains the current directory structure on node5
 
 [This](https://github.com/jbsouthe/cloudComputing/wiki/Lab-Environment) has information on our lab environment's network structure
 
-To set up the Tomcat and MySQL instances needed to get Roboweb running, go [here](https://github.com/jbsouthe/cloudComputing/wiki/Development-Environment)
+[This](https://github.com/jbsouthe/cloudComputing/wiki/Development-Environment) has information on setting up the Tomcat and MySQL instances needed to get Roboweb running.
 
-To deploy Bosh, Cloud Foundry, and/or a Hello World or Roboweb app on Cloud Foundry, go [here](https://github.com/jbsouthe/cloudComputing/wiki/Deploying-on-Cloud-Foundry)
+[This](https://github.com/jbsouthe/cloudComputing/wiki/Deploying-on-Cloud-Foundry) explains how to deploy Bosh and Cloud Foundry. It also explains how to set up a Hello World or Roboweb app on Cloud Foundry.
 
-To deploy the Cloud Foundry Web UI, go [here](https://github.com/jbsouthe/cloudComputing/wiki/CF-WebUI)
+[This]((https://github.com/jbsouthe/cloudComputing/wiki/CF-WebUI) explains how to deploy the Cloud Foundry Web UI.
 
 [This](https://github.com/jbsouthe/cloudComputing/wiki/User-and-Resource-Access-Model) describes a sample access control model.
 
-To see changes made to Robocode, go [here](https://github.com/jbsouthe/cloudComputing/wiki/Robocode)
+[This](https://github.com/jbsouthe/cloudComputing/wiki/Robocode) doc discusses changes made to Robocode
 
 
 # Next Steps
