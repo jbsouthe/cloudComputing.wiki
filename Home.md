@@ -6,6 +6,8 @@ Please try to make your documentation readable and re-usable. Don't just dump lo
 
 If you are trying to read a wiki page and have no clue WTF it's saying, send a Whatsapp message to the author.
 
+Whenever you add a new file or directory, we'd love if you could add it to our [directory structure wiki page](https://github.com/jbsouthe/cloudComputing/wiki/Directory-Structure) with a brief description of what it does so we don't have a bunch of mysterious files floating around the file system :)
+
 
 # Overview of the Wiki
 
