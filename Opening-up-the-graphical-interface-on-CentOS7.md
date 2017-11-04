@@ -1,1 +1,0 @@
-`systemctl isolate graphical.target`
