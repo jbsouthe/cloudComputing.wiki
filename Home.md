@@ -1,3 +1,9 @@
+# How to use this Wiki
+
+This wiki is based on Markdown, a markup language that makes your text pretty. If you have not used Markdown before, *please* refer to a [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) while editing pages. Ugly pages are unhelpful pages.
+
+Please try to make your documentation readable and re-usable. Don't just dump long lists of terminal commands without explaining what they do and/or where you found them. 
+
 # Overview of the Wiki
 
 [This](https://github.com/jbsouthe/cloudComputing/wiki/Directory-Structure) explains the current directory structure on node5
@@ -11,6 +17,8 @@ To deploy Bosh, Cloud Foundry, and/or a Hello World or Roboweb app on Cloud Foun
 To deploy the Cloud Foundry Web UI, go [here](https://github.com/jbsouthe/cloudComputing/wiki/CF-WebUI)
 
 [This](https://github.com/jbsouthe/cloudComputing/wiki/User-and-Resource-Access-Model) describes a sample access control model.
+
+To see changes made to Robocode, go [here](https://github.com/jbsouthe/cloudComputing/wiki/Robocode)
 
 
 # Next Steps
