@@ -2,7 +2,7 @@
 
 This wiki is based on Markdown, a markup language that makes your text pretty. If you have not used Markdown before, *please* refer to a [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) while editing pages. Ugly pages are unhelpful pages.
 
-Please try to make your documentation readable and re-usable. Don't just dump long lists of terminal commands without explaining what they do and/or where you found them. Don't underestimate how valuable it is to write high-quality documentation - you and everyone else will probably forget what you did in a few days, but your documentation will remain here forever.
+Please try to make your documentation readable and re-usable. Don't just dump long lists of terminal commands without explaining what they do and/or where you found them. Don't underestimate how valuable it is to write high-quality documentation - you and everyone else will forget what you did in a few days, but your documentation will remain here forever.
 
 If you are trying to read a wiki page and have no clue WTF it's saying, send a Whatsapp message to the author.
 
