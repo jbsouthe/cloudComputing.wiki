@@ -15,7 +15,7 @@ Whenever you add a new file or directory, we'd love if you could add it to our [
 
 [This](https://github.com/jbsouthe/cloudComputing/wiki/Lab-Environment) has information on our lab environment's network structure
 
-[This](https://github.com/jbsouthe/cloudComputing/wiki/Development-Environment) has information on setting up the Tomcat and MySQL instances needed to get Roboweb running.
+[This](https://github.com/jbsouthe/cloudComputing/wiki/Setting-up-the-Development-Environment) has information on setting up the Tomcat and MySQL instances needed to get Roboweb running.
 
 [This](https://github.com/jbsouthe/cloudComputing/wiki/Setting-up-Bosh-and-Cloud-Foundry) explains how to deploy Bosh and Cloud Foundry.
 
