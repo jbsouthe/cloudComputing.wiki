@@ -29,5 +29,4 @@ Whenever you add a new file or directory, we'd love if you could add it to our [
 # Next Steps
 1. Need to make sure external accesses using url directly is impossible. URL & Database need to be protected with authentication and partitioning in DB
 2. UAA login integration / user authentication based on additional user access layer
-3. Functionalities of RoboCode (You can decide to what extend you want your RoboCode to be)
-4. Routing mechanism needs to be documented
+3. Routing mechanism needs to be documented
