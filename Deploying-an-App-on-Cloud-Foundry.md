@@ -39,7 +39,7 @@ Another error you might run into is `bash: bin/startup.sh: No such file or direc
 
 https://mytomcat.bosh-lite.com/servlets/servlet/example
 
-# Deploying Roboweb on Cloud Foundry
+# Deploying Robodev on Cloud Foundry
 
 Just follow the above instructions, but in `~/workspace/cloudComputing/apache-tomcat-7.0.81` instead.
 
@@ -48,3 +48,10 @@ I have already done so. To deploy Roboweb on Cloud Foundry, simply run `cf push`
 https://robodev.bosh-lite.com/roboweb
 
 Make sure you name the app `robodev` (done in the `manifest.yml`). If you don't then our current network setup won't work.
+
+## Create a Security Group for Robodev
+
+In order for robodev to connect to MySQL, you need to create a security group. We have alrady set up this configuration in mysql-asg.json. Run the following commands:
+
+    cf create-security-group local-mysql mysql-asg.json
+    cf bind-security-group local-mysql <organization>
