@@ -42,6 +42,12 @@ Whenever you add a new file or directory, we'd love if you could add it to our [
 Run `ant` in the cloudComputing directory to re-build the app.
 
 # Next Steps
-1. Need to make sure external accesses using url directly is impossible. URL & Database need to be protected with authentication and partitioning in DB
-2. UAA login integration / user authentication based on additional user access layer
-3. Routing mechanism needs to be documented
+User Authentication Layer - you should be able to login to Robocode app with a UAA account you create
+    Building UAA environment - Romi
+    UAA integration - John
+    Robocode visibility for robots based on user authentication (SQL, JSP) - Tom, Avisha
+    functionality to Add, Edit, List, etc. users - ???
+
+Multitenancy - you should be able to access our Robocode instance from users in multiple organizations    
+
+Thursday goal (11/9): UAA up and running and Robocode integrated to use UAA for authentication (for login)
