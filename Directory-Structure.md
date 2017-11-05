@@ -23,3 +23,7 @@ The Roboweb application. To deploy, go to `cloudComputing/dist/local/robodev` an
 # ~/deployments/vbox
 
 contains stuff needed to run virtual box
+
+# /etc/httpd/conf/httpd.conf
+
+config for Apache web server; load balancer; serves as forwarder for deployment
