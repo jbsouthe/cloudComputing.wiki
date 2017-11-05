@@ -28,6 +28,19 @@ Whenever you add a new file or directory, we'd love if you could add it to our [
 [This](https://github.com/jbsouthe/cloudComputing/wiki/Robocode) doc discusses changes made to Robocode
 
 
+# Miscellaneous 
+
+## Debugging
+
+    cf logs <appname>
+    cf ssh <appname>
+
+## Modifying the build
+
+`build.xml` contains build info. 
+
+Run `ant` in the cloudComputing directory to re-build the app.
+
 # Next Steps
 1. Need to make sure external accesses using url directly is impossible. URL & Database need to be protected with authentication and partitioning in DB
 2. UAA login integration / user authentication based on additional user access layer
