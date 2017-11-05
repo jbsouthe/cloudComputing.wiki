@@ -45,4 +45,6 @@ Just follow the above instructions, but in `~/workspace/cloudComputing/apache-to
 
 I have already done so. To deploy Roboweb on Cloud Foundry, simply run `cf push` in `/home/admin/apache-tomcat-7.0.81/webapps/roboweb`.
 
-https://roboweb.bosh-lite.com/roboweb
+https://robodev.bosh-lite.com/roboweb
+
+Make sure you name the app `robodev` (done in the `manifest.yml`). If you don't then our current network setup won't work.
