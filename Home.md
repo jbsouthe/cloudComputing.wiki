@@ -43,10 +43,10 @@ Run `ant` in the cloudComputing directory to re-build the app.
 
 # Next Steps
 User Authentication Layer - you should be able to login to Robocode app with a UAA account you create
-    Building UAA environment - Romi
-    UAA integration - John
-    Robocode visibility for robots based on user authentication (SQL, JSP) - Tom, Avisha
-    functionality to Add, Edit, List, etc. users - ???
+* Building UAA environment - Romi
+* UAA integration - John
+* Robocode visibility for robots based on user authentication (SQL, JSP) - Tom, Avisha
+* functionality to Add, Edit, List, etc. users - ???
 
 Multitenancy - you should be able to access our Robocode instance from users in multiple organizations    
 
