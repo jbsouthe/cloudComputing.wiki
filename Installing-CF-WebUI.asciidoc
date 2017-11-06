@@ -32,7 +32,7 @@
        Assign role to the user using below command -
        `$ cf set-org-role uaadmin cloudfoundry OrgManager`
 
-    8. Login into CF WebUI using https://cf-webui.bosh-lite.com/ URL and below credentials:
+    8. Login into CF WebUI using https://cf-webui.bosh-lite.com URL and below credentials:
        User - uaadmin
        Password - uaadmin
 
