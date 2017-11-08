@@ -44,7 +44,7 @@ Run `ant` in the cloudComputing directory to re-build the app.
 # Next Steps
 User Authentication Layer - you should be able to login to Robocode app with a UAA account you create. You should be able to create roles and assign those roles to users. Those roles will include permissions to View, Edit, Compile, and Play with different robots in the datbase.
 * Building UAA environment - Romi
-* UAA integration - John
+* UAA integration in Robocode - John
 * Robocode visibility for robots based on user authentication (SQL, JSP) - Tom, Avisha
 * functionality to Add, Edit, and List roles and users, and assign those roles to users - Karan
 
