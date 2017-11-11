@@ -13,3 +13,8 @@ Here is our Bosh Lite Director Information:
     User      (not logged in)
 
 Our Bosh Director's API endpoint is `192.168.50.6`.
+
+To get the password for the Bosh Director:
+
+    cd ~/workspace/deployments/vbox
+    bosh int creds.yml --path /admin_password
