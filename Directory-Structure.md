@@ -1,3 +1,7 @@
+# RobocodeV1
+
+This is the version of Robocode we are developing on. Not Robocode-old.
+
 # ~/install+deploy_bosh+cf.sh
 
 run this script to install and deploy a new instance of bosh and cloud foundry in case everything goes to crap
