@@ -29,6 +29,8 @@ When you add a new file or directory, I'd love if you could add it to our [direc
 
 [This](https://github.com/jbsouthe/cloudComputing/wiki/UAA) describes UAA.
 
+[This](https://github.com/jbsouthe/cloudComputing/wiki/Suspend-and-Resume-the-Bosh-director) discusses suspending and resuming the BOSH director virtual machine (always make sure to suspend before powering off the machine)
+
 
 # Miscellaneous 
 
