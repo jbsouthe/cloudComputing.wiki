@@ -1,3 +1,9 @@
+Delete the Bosh Director VM if you already have it
+
+Run the `./install+deploy_bosh+cf.sh` script in the cloudComputing directory
+
+---
+
 Literally just follow [this guide](https://banck.net/2017/03/deploying-cloud-foundry-virtualbox-using-bosh-cli-v2/), replacing the directories he uses with your own. I set the bosh-deployment, cf-deployment, and vbox directories inside a directory called `~/workspace`.
 
 Here is our Bosh Lite Director Information:
