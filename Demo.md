@@ -2,6 +2,8 @@ Create an org: `cf create-org cloudfoundry2`
 
 List orgs: `cf orgs`
 
+Create space: `cf create-space development2 -o cloudfoundry`
+
 List spaces: `cf spaces cloudfoundry2`
 
 List users in space: `cf space-users cloudfoundry2 development`
